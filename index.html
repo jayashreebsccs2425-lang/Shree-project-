@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jayashree B | DevOps Engineer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      position: fixed;
+      width: 100%;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.6);
+      z-index: 1000;
+    }
+
+    header h1 {
+      font-size: 22px;
+      color: #00e0ff;
+      animation: slideDown 1s ease;
+    }
+
+    header nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    header nav a:hover {
+      color: #00e0ff;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 100px 50px 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+
+    #home h2 {
+      font-size: 40px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    #home p {
+      margin-top: 15px;
+      font-size: 20px;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    .btn {
+      margin-top: 25px;
+      padding: 12px 25px;
+      border: none;
+      background: #00e0ff;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 25px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+      animation: fadeUp 1.2s ease-in-out;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    footer {
+      background: rgba(0,0,0,0.7);
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    /* Animations */
+    @keyframes slideDown {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1>Jayashree B</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home -->
+  <section id="home">
+    <h2>Hello, I'm <span style="color:#00e0ff;">Jayashree</span></h2>
+    <p>A Passionate DevOps Engineer 🚀</p>
+    <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+      Hire Me
+    </button>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a DevOps Engineer specializing in cloud infrastructure, automation,
+      CI/CD pipelines, and containerization. I love solving complex problems
+      and making development processes smoother and more efficient.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>B.Sc Computer Science</h3>
+        <p>SSKV College of Arts and Science for Women</p>
+        <p>2024-2027</p>
+        <p>Focused on Computer Science fundamentals, programming, and cloud technologies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card-container">
+      <div class="card">⚙️ CI/CD (Jenkins, GitHub Actions)</div>
+      <div class="card">☁️ Cloud (AWS, Azure)</div>
+      <div class="card">🐳 Docker & Kubernetes</div>
+      <div class="card">📜 Scripting (Python, Bash)</div>
+      <div class="card">🔒 Security & Monitoring</div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="card-container">
+      <div class="card">
+        <h3>Cloud Deployment Automation</h3>
+        <p>Automated AWS infrastructure using Terraform and Ansible.</p>
+      </div>
+      <div class="card">
+        <h3>CI/CD Pipeline</h3>
+        <p>Built robust pipelines using Jenkins, Docker, and Kubernetes.</p>
+      </div>
+      <div class="card">
+        <h3>Monitoring Dashboard</h3>
+        <p>Implemented real-time monitoring with Prometheus & Grafana.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Let’s work together! Drop a message below 👇</p>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" placeholder="Your Name" required style="padding:10px;margin:10px;width:250px;border-radius:10px;border:none;" />
+      <input type="email" placeholder="Your Email" required style="padding:10px;margin:10px;width:250px;border-radius:10px;border:none;" />
+      <textarea placeholder="Your Message" required style="padding:10px;margin:10px;width:250px;height:100px;border-radius:10px;border:none;"></textarea><br>
+      <button type="submit" class="btn">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Jayashree B | DevOps Engineer</p>
+  </footer>
+
+  <script>
+    function sendMessage(e){
+      e.preventDefault();
+      alert("Thank you! Your message has been sent ✅");
+    }
+  </script>
+</body>
+</html>
+<!-- partial -->
+  
+</body>
+</html>
